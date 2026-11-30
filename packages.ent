@@ -149,11 +149,11 @@
 <!ENTITY elfutils-fin-du "159 MB">
 <!ENTITY elfutils-fin-sbu "0.3 SBU">
 
-<!ENTITY expat-version "2.10.0">
-<!ENTITY expat-dl-version "2_10_0">
-<!ENTITY expat-size "532 KB">
+<!ENTITY expat-version "2.11.0">
+<!ENTITY expat-dl-version "2_11_0">
+<!ENTITY expat-size "547 KB">
 <!ENTITY expat-url "&github;/libexpat/libexpat/releases/download/R_&expat-dl-version;/expat-&expat-version;.tar.xz">
-<!ENTITY expat-md5 "8acc7a0749ef59fd17e6b19494cf0bc8">
+<!ENTITY expat-md5 "90d463c3335cb0450fd31a8ecad50d1c">
 <!ENTITY expat-home "https://libexpat.github.io/">
 <!ENTITY expat-fin-du "12 MB">
 <!ENTITY expat-fin-sbu "0.1 SBU">
@@ -186,10 +186,10 @@
 <!ENTITY findutils-fin-du "71 MB">
 <!ENTITY findutils-fin-sbu "0.9 SBU">
 
-<!ENTITY flex-version "2.6.13">
-<!ENTITY flex-size "1,791 KB">
+<!ENTITY flex-version "2.7.12">
+<!ENTITY flex-size "1,859 KB">
 <!ENTITY flex-url "&github;/westes/flex/releases/download/v&flex-version;/flex-&flex-version;.tar.gz">
-<!ENTITY flex-md5 "e302a814cf45e4eb1afafc4e226aef5b">
+<!ENTITY flex-md5 "916480e4253283675fd4bb90f245377b">
 <!ENTITY flex-home "&github;/westes/flex">
 <!ENTITY flex-fin-du "33 MB">
 <!ENTITY flex-fin-sbu "0.1 SBU">
@@ -202,10 +202,10 @@
 <!ENTITY flit-core-fin-du "1.3 MB">
 <!ENTITY flit-core-fin-sbu "less than 0.1 SBU">
 
-<!ENTITY gawk-version "5.4.1">
-<!ENTITY gawk-size "3,749 KB">
+<!ENTITY gawk-version "5.4.2">
+<!ENTITY gawk-size "3,798 KB">
 <!ENTITY gawk-url "&gnu;gawk/gawk-&gawk-version;.tar.xz">
-<!ENTITY gawk-md5 "d379c2110e7a3e15347dd5559a41ad64">
+<!ENTITY gawk-md5 "e060a8efe8b2215933d178b4f8e8eb94">
 <!ENTITY gawk-home "&gnu-software;gawk/">
 <!ENTITY gawk-tmp-du "52 MB">
 <!ENTITY gawk-tmp-sbu "0.1 SBU">
@@ -311,10 +311,10 @@
 <!ENTITY gzip-fin-du "21 MB">
 <!ENTITY gzip-fin-sbu "0.1 SBU">
 
-<!ENTITY iana-etc-version "20261106">
+<!ENTITY iana-etc-version "20261124">
 <!ENTITY iana-etc-size "598 KB">
 <!ENTITY iana-etc-url "https://github.com/Mic92/iana-etc/releases/download/&iana-etc-version;/iana-etc-&iana-etc-version;.tar.gz">
-<!ENTITY iana-etc-md5 "c96bc2660cc13411baa73d55a6f27a2a">
+<!ENTITY iana-etc-md5 "a37dc94fd895f4d34f100f1091db8148">
 <!ENTITY iana-etc-home "https://www.iana.org/protocols">
 <!ENTITY iana-etc-fin-du "4.8 MB">
 <!ENTITY iana-etc-fin-sbu "less than 0.1 SBU">
@@ -351,10 +351,10 @@
 <!ENTITY kbd-fin-du "45 MB">
 <!ENTITY kbd-fin-sbu "0.1 SBU">
 
-<!ENTITY kmod-version "34.3">
+<!ENTITY kmod-version "34.4">
 <!ENTITY kmod-size "435 KB">
 <!ENTITY kmod-url "&kernel;linux/utils/kernel/kmod/kmod-&kmod-version;.tar.xz">
-<!ENTITY kmod-md5 "142a3e10a40fb14fadedae2e2147c2d6">
+<!ENTITY kmod-md5 "5f83469509fe082ee4ef0e31cf4ab979">
 <!ENTITY kmod-home "https://github.com/kmod-project/kmod">
 <!ENTITY kmod-fin-du "6.8 MB">
 <!ENTITY kmod-fin-sbu "less than 0.1 SBU">
@@ -383,10 +383,10 @@
 <!ENTITY libcap-fin-du "3.1 MB">
 <!ENTITY libcap-fin-sbu "less than 0.1 SBU">
 
-<!ENTITY libffi-version "3.8.0">
-<!ENTITY libffi-size "1,545 KB">
+<!ENTITY libffi-version "3.8.2">
+<!ENTITY libffi-size "1,638 KB">
 <!ENTITY libffi-url "https://github.com/libffi/libffi/releases/download/v&libffi-version;/libffi-&libffi-version;.tar.gz">
-<!ENTITY libffi-md5 "96fe46f2a7bb82559b35a268a2c000ba">
+<!ENTITY libffi-md5 "dc4caa3794ac519cd8b15aee40fd74b0">
 <!ENTITY libffi-home "https://sourceware.org/libffi/">
 <!ENTITY libffi-fin-du "12 MB">
 <!ENTITY libffi-fin-sbu "1.7 SBU">
@@ -418,12 +418,12 @@
 <!ENTITY linux-major-version "7">
 <!ENTITY linux-minor-version "3">
 <!ENTITY linux-majmin-version "&linux-major-version;.&linux-minor-version;">
-<!ENTITY linux-patch-version "4">
+<!ENTITY linux-patch-version "6">
 <!--<!ENTITY linux-version "&linux-major-version;.&linux-minor-version;">-->
 <!ENTITY linux-version "&linux-major-version;.&linux-minor-version;.&linux-patch-version;">
-<!ENTITY linux-size "158,633 KB">
+<!ENTITY linux-size "158,802 KB">
 <!ENTITY linux-url "&kernel;linux/kernel/v&linux-major-version;.x/linux-&linux-version;.tar.xz">
-<!ENTITY linux-md5 "793753003d61c5f9b9cbfd9582d90fc6">
+<!ENTITY linux-md5 "1b51eab245496f23a008bb77edaa5d38">
 <!ENTITY linux-home "https://www.kernel.org/">
 <!-- measured for 6.10.1 / gcc-14.1.0 on x86_64 with -j4 : 
  minimum is allnoconfig 
@@ -466,10 +466,10 @@
 <!ENTITY make-fin-du "13 MB">
 <!ENTITY make-fin-sbu "0.6 SBU">
 
-<!ENTITY man-db-version "2.13.1">
-<!ENTITY man-db-size "2,061 KB">
+<!ENTITY man-db-version "2.13.3">
+<!ENTITY man-db-size "2,121 KB">
 <!ENTITY man-db-url "&savannah;/releases/man-db/man-db-&man-db-version;.tar.xz">
-<!ENTITY man-db-md5 "b6335533cbeac3b24cd7be31fdee8c83">
+<!ENTITY man-db-md5 "5bb8a42b509c0ad84a1d284a2f382c89">
 <!ENTITY man-db-home "https://www.nongnu.org/man-db/">
 <!ENTITY man-db-fin-du "44 MB">
 <!ENTITY man-db-fin-sbu "0.3 SBU">
@@ -551,10 +551,10 @@
 <!ENTITY openssl-fin-du "1.0 GB">
 <!ENTITY openssl-fin-sbu "1.9 SBU">
 
-<!ENTITY packaging-version "26.3">
-<!ENTITY packaging-size "307 KB">
+<!ENTITY packaging-version "26.4">
+<!ENTITY packaging-size "348 KB">
 <!ENTITY packaging-url "https://files.pythonhosted.org/packages/source/p/packaging/packaging-&packaging-version;.tar.gz">
-<!ENTITY packaging-md5 "c6809ec56986682ceffe573b8778a1ce">
+<!ENTITY packaging-md5 "88df38c3af84ee690290797ea28c701d">
 <!ENTITY packaging-home "&pypi-home;/packaging/">
 <!ENTITY packaging-fin-du "3.0 MB">
 <!ENTITY packaging-fin-sbu "less than 0.1 SBU">
@@ -591,10 +591,10 @@
 <!ENTITY perl-fin-du "261 MB">
 <!ENTITY perl-fin-sbu "1.3 SBU">
 
-<!ENTITY pkgconf-version "3.0.10">
+<!ENTITY pkgconf-version "3.0.11">
 <!ENTITY pkgconf-size "420 KB">
 <!ENTITY pkgconf-url "https://distfiles.ariadne.space/pkgconf/pkgconf-&pkgconf-version;.tar.xz">
-<!ENTITY pkgconf-md5 "a825346f51f1ca2f09dddf891e6d1e3c">
+<!ENTITY pkgconf-md5 "d5c53daae80ef33dd46108af84f65e0a">
 <!ENTITY pkgconf-home "https://github.com/pkgconf/pkgconf">
 <!ENTITY pkgconf-fin-du "47 MB">
 <!ENTITY pkgconf-fin-sbu "less than 0.1 SBU">
@@ -659,10 +659,10 @@
 <!ENTITY setuptools-fin-du "19 MB">
 <!ENTITY setuptools-fin-sbu "less than 0.1 SBU">
 
-<!ENTITY shadow-version "4.20.3">
-<!ENTITY shadow-size "2,277 KB">
+<!ENTITY shadow-version "4.20.4">
+<!ENTITY shadow-size "2,261 KB">
 <!ENTITY shadow-url "&github;/shadow-maint/shadow/releases/download/&shadow-version;/shadow-&shadow-version;.tar.xz">
-<!ENTITY shadow-md5 "dd905c09b339e825b21512df7ba49063">
+<!ENTITY shadow-md5 "afcc4fb5b6ddce28ba20fc7df480670b">
 <!ENTITY shadow-home "&github;/shadow-maint/shadow/">
 <!ENTITY shadow-fin-du "112 MB">
 <!ENTITY shadow-fin-sbu "0.1 SBU">
@@ -771,9 +771,9 @@
 <!ENTITY util-linux-fin-du "362 MB">
 <!ENTITY util-linux-fin-sbu "0.5 SBU">
 
-<!ENTITY vim-version "9.2.1351">
+<!ENTITY vim-version "9.2.1434">
 <!ENTITY vim-docdir "vim/vim92">
-<!ENTITY vim-size "19,961 KB">
+<!ENTITY vim-size "20,048 KB">
 <!ENTITY vim-url "https://github.com/vim/vim/archive/v&vim-version;/vim-&vim-version;.tar.gz">
 <!-- N.B. LFS 9.0 uses
      https://github.com/vim/vim/archive/v8.1.1846/vim-8.1.1846.tar.gz
@@ -786,7 +786,7 @@
      release.  The "Next" button just sets "after=" in the URL.  For
      example, https://github.com/vim/vim/tags?after=v8.1.1847 will show
      us v8.1.1846. -->
-<!ENTITY vim-md5 "4112cc60ba7aebb5e73da643ccdea7fd">
+<!ENTITY vim-md5 "81dbf2947047fabfc8215b022609b602">
 <!ENTITY vim-home "https://www.vim.org">
 <!ENTITY vim-fin-du "234 MB">
 <!ENTITY vim-fin-sbu "3.3 SBU">
@@ -831,10 +831,10 @@
 <!ENTITY zlib-fin-du "5.4 MB">
 <!ENTITY zlib-fin-sbu "less than 0.1 SBU">
 
-<!ENTITY zstd-version "1.5.7">
-<!ENTITY zstd-size "2,378 KB">
+<!ENTITY zstd-version "1.6.0">
+<!ENTITY zstd-size "2,505 KB">
 <!ENTITY zstd-url "https://github.com/facebook/zstd/releases/download/v&zstd-version;/zstd-&zstd-version;.tar.gz">
-<!ENTITY zstd-md5 "780fc1896922b1bc52a4e90980cdda48">
+<!ENTITY zstd-md5 "b9ed8b476cd65a9c0122d630684237fc">
 <!ENTITY zstd-home "https://facebook.github.io/zstd/">
 <!ENTITY zstd-fin-du "88 MB">
 <!ENTITY zstd-fin-sbu "0.4 SBU">
