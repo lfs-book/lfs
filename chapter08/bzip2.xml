@@ -96,7 +96,7 @@ ln -sfv libbz2.so.&bzip2-version; /usr/lib/libbz2.so</userinput></screen>
     <filename class='libraryfile'>libbz2.so.1</filename> that some other
     distros are using. Create a compatibility symlink for them:</para>
 
-<screen><userinput>ln -sfv libbz2.so.&bzip2-version; /usr/lib/libbz2.so.1</userinput></screen>
+<screen><userinput remap="install">ln -sfv libbz2.so.&bzip2-version; /usr/lib/libbz2.so.1</userinput></screen>
 
     <note>
       <para>The symlink approach is only valid here because the library
