@@ -61,6 +61,11 @@
       <option>--without-gcc-arch</option> to produce a generic library.</para>
     </note>
 
+    <para>Fix two buffer overflow bugs with certain argument or return
+    value types of the FFI callee:</para>
+
+    <screen><userinput remap="pre">patch -Np1 -i ../&libffi-loongarch-patch;</userinput></screen>
+
     <para>Prepare Libffi for compilation:</para>
 
 <screen><userinput remap="configure">./configure --prefix=/usr    \

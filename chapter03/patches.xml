@@ -114,6 +114,13 @@
         <para>MD5 sum: <literal>&kbd-backspace-patch-md5;</literal></para>
       </listitem>
     </varlistentry>
+    <varlistentry>
+      <term>Libffi LoongArch Fixes Patch - <token>&libffi-loongarch-patch-size;</token>:</term>
+      <listitem>
+        <para>Download: <ulink url="&lfs-root;~xry111/lfs/patches/&libffi-loongarch-patch;"/></para>
+        <para>MD5 sum: <literal>&libffi-loongarch-patch-md5;</literal></para>
+      </listitem>
+    </varlistentry>
 <!--
     <varlistentry>
       <term>Meson Upstream Fix Patch - <token>&meson-fix-patch-size;</token>:</term>

@@ -74,3 +74,7 @@
 <!ENTITY gcc-loongarch-fixes-patch "gcc-&gcc-version;-loongarch_fix-1.patch">
 <!ENTITY gcc-loongarch-fixes-patch-md5 "2a7fb94ad80a1a30f029fbfef66e9065">
 <!ENTITY gcc-loongarch-fixes-patch-size "3.3 KB">
+
+<!ENTITY libffi-loongarch-patch "libffi-&libffi-version;-loongarch_fixes-1.patch">
+<!ENTITY libffi-loongarch-patch-md5 "0c27be50ff1ac756f5af76657e13e66d">
+<!ENTITY libffi-loongarch-patch-size "8.2 KB">
