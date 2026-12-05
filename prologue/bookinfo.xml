@@ -30,11 +30,11 @@
       <firstname>Editor: Joe</firstname>
       <surname>Locash</surname>
     </author>
-
+<!--
     <author>
       <firstname>Editor: Douglas R.</firstname>
       <surname>Reno</surname>
-    </author>
+    </author> -->
   </authorgroup>
 
   <copyright id="copyright">

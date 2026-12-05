@@ -17,9 +17,7 @@
   <itemizedlist>
 
     <listitem>
-      <para><ulink url="mailto:gerard@linuxfromscratch.org">Gerard
-      Beekmans</ulink> &lt;gerard@linuxfromscratch.org&gt; &ndash;
-      LFS Creator</para>
+      <para>Gerard Beekmans &ndash; LFS Creator</para>
     </listitem>
 
     <listitem>
@@ -29,9 +27,7 @@
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:jim@linuxfromscratch.org">Jim
-      Gifford</ulink> &lt;jim@linuxfromscratch.org&gt; &ndash; CLFS Project
-      Co-Leader</para>
+      <para>Jim Gifford &ndash; CLFS Project Co-Leader</para>
     </listitem>
 
     <listitem>
@@ -45,8 +41,12 @@
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:ken@linuxfromscratch.org">Ken Moffat</ulink>
-      &lt;ken@linuxfromscratch.org&gt; &ndash; BLFS Editor</para>
+      <para>Ken Moffat &ndash; BLFS Editor</para>
+    </listitem>
+
+    <listitem>
+      <para><ulink url="mailto:renodr@linuxfromscratch.org">Doug Reno</ulink>
+      &lt;renodr@linuxfromscratch.org&gt; &ndash; LFS and BLFS Editor</para>
     </listitem>
 
     <listitem>
@@ -69,15 +69,11 @@
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:johan@linuxfromscratch.org">Johan
-      Lenglet</ulink> &lt;johan@linuxfromscratch.org&gt; &ndash; French LFS
-      translation project until 2008</para>
+      <para>Johan Lenglet &ndash; French LFS translation project until 2008</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:jmengual@linuxfromscratch.org">Jean-Philippe
-      Mengual </ulink> &lt;jmengual@linuxfromscratch.org&gt; &ndash; French LFS
-      translation project 2008-2016</para>
+      <para>Jean-Philippe Mengual &ndash; French LFS translation project 2008-2016</para>
     </listitem>
 
     <listitem>
@@ -87,9 +83,7 @@
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:lizardo@linuxfromscratch.org">Anderson
-      Lizardo</ulink> &lt;lizardo@linuxfromscratch.org&gt; &ndash;
-      Portuguese LFS translation project historical</para>
+      <para>Anderson Lizardo &ndash; Portuguese LFS translation project historical</para>
     </listitem>
 
     <listitem>
@@ -151,9 +145,7 @@
   <itemizedlist>
 
     <listitem>
-      <para><ulink url="mailto:manuel@linuxfromscratch.org">Manuel
-      Canales Esparcia</ulink> &lt;manuel@linuxfromscratch.org&gt; &ndash;
-      lfsmirror.lfs-es.info mirror</para>
+      <para>Manuel Canales Esparcia &ndash; lfsmirror.lfs-es.info mirror</para>
     </listitem>
 
     <listitem>
@@ -232,12 +224,12 @@
       <para><ulink url="mailto:kontakt@wankoo.org">Benjamin Heil</ulink>
       &lt;kontakt@wankoo.org&gt; &ndash; lfs.wankoo.org mirror</para>
     </listitem>
-
+<!--
     <listitem>
       <para><ulink url="mailto:info@linuxfromscratch.org.ru">Anton Maisak</ulink>
       &lt;info@linuxfromscratch.org.ru&gt; &ndash; linuxfromscratch.org.ru mirror</para>
     </listitem>
-
+-->
   </itemizedlist>
 
   <bridgehead renderas="sect3">Asian Mirrors</bridgehead>
@@ -283,22 +275,17 @@
     </listitem>
 
     <listitem>
-      <para>Archaic
-      &lt;archaic@linuxfromscratch.org&gt; &ndash; LFS Technical Writer/Editor,
+      <para>Archaic &ndash; LFS Technical Writer/Editor,
       HLFS Project Leader, BLFS Editor, Hints and Patches Project
       Maintainer</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:matthew@linuxfromscratch.org">Matthew
-      Burgess</ulink> &lt;matthew@linuxfromscratch.org&gt; &ndash;
-      LFS Project Leader, LFS Technical Writer/Editor</para>
+      <para>Matthew Burgess &ndash; LFS Project Leader, LFS Technical Writer/Editor</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:nathan@linuxfromscratch.org">Nathan
-      Coulson</ulink> &lt;nathan@linuxfromscratch.org&gt; &ndash;
-      LFS-Bootscripts Maintainer</para>
+      <para>Nathan Coulson &ndash; LFS-Bootscripts Maintainer</para>
     </listitem>
 
     <listitem>
@@ -314,15 +301,11 @@
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:jeroen@linuxfromscratch.org">Jeroen
-      Coumans</ulink> &lt;jeroen@linuxfromscratch.org&gt; &ndash; Website
-      Developer, FAQ Maintainer</para>
+      <para>Jeroen Coumans &ndash; Website Developer, FAQ Maintainer</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:manuel@linuxfromscratch.org">Manuel
-      Canales Esparcia</ulink> &lt;manuel@linuxfromscratch.org&gt; &ndash;
-      LFS/BLFS/HLFS XML and XSL Maintainer</para>
+      <para>Manuel Canales Esparcia &ndash; LFS/BLFS/HLFS XML and XSL Maintainer</para>
     </listitem>
 
     <listitem>
@@ -334,15 +317,11 @@
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:jhuntwork@linuxfromscratch.org">Jeremy
-      Huntwork</ulink> &lt;jhuntwork@linuxfromscratch.org&gt; &ndash; LFS
-      Technical Writer, LFS LiveCD Maintainer</para>
+      <para>Jeremy Huntwork &ndash; LFS Technical Writer, LFS LiveCD Maintainer</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:bryan@linuxfromscratch.org">Bryan
-      Kadzban</ulink> &lt;bryan@linuxfromscratch.org&gt; &ndash; LFS
-      Technical Writer</para>
+      <para>Bryan Kadzban &ndash; LFS Technical Writer</para>
     </listitem>
 
     <listitem>
@@ -352,15 +331,11 @@
     <listitem><para>Seth W. Klein &ndash; FAQ maintainer</para></listitem>
 
     <listitem>
-      <para><ulink url="mailto:nicholas@linuxfromscratch.org">Nicholas
-      Leippe</ulink> &lt;nicholas@linuxfromscratch.org&gt; &ndash; Wiki
-      Maintainer</para>
+      <para>Nicholas Leippe &ndash; Wiki Maintainer</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:lizardo@linuxfromscratch.org">Anderson
-      Lizardo</ulink> &lt;lizardo@linuxfromscratch.org&gt; &ndash; Website
-      Backend-Scripts Maintainer</para>
+      <para>Anderson Lizardo &ndash; Website Backend-Scripts Maintainer</para>
     </listitem>
 
     <listitem>
@@ -376,37 +351,31 @@
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:dnicholson@linuxfromscratch.org">Dan
-      Nicholson</ulink> &lt;dnicholson@linuxfromscratch.org&gt; &ndash; LFS and
-      BLFS Editor</para>
+      <para>Dan Nicholson &ndash; LFS and BLFS Editor</para>
     </listitem>
-
+<!--
     <listitem>
       <para><ulink url="mailto:alexander@linuxfromscratch.org">Alexander
       E. Patrakov</ulink> &lt;alexander@linuxfromscratch.org&gt; &ndash; LFS
       Technical Writer, LFS Internationalization Editor,
       LFS Live CD Maintainer</para>
     </listitem>
-
+-->
     <listitem>
       <para>Simon Perreault</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:scot@linuxfromscratch.org">Scot Mc
-      Pherson</ulink> &lt;scot@linuxfromscratch.org&gt; &ndash; LFS NNTP
-      Gateway Maintainer</para>
+      <para>Scot McPherson &ndash; LFS NNTP Gateway Maintainer</para>
     </listitem>
 
     <listitem>
       <para><ulink url="mailto:renodr@linuxfromscratch.org">Douglas R. Reno</ulink>
-      &lt;renodr@linuxfromscratch.org&gt; &ndash; Systemd Editor</para>
+      &lt;renodr@linuxfromscratch.org&gt; &ndash; LFS and BLFS Editor</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:ryan@linuxfromscratch.org">Ryan
-      Oliver</ulink> &lt;ryan@linuxfromscratch.org&gt; &ndash; CLFS Project
-      Co-Leader</para>
+      <para>Ryan Oliver &ndash; CLFS Project Co-Leader</para>
     </listitem>
 
     <listitem>
@@ -420,21 +389,16 @@
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:jwrober@linuxfromscratch.org">James
-      Robertson</ulink> &lt;jwrober@linuxfromscratch.org&gt; &ndash; Bugzilla
-      Maintainer</para>
+      <para>James Robertson &ndash; Bugzilla Maintainer</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:tushar@linuxfromscratch.org">Tushar
-      Teredesai</ulink> &lt;tushar@linuxfromscratch.org&gt; &ndash; BLFS Book
-      Editor, Hints and Patches Project Leader</para>
+      <para>Tushar Teredesai &ndash; BLFS Book  Editor, Hints and Patches Project Leader</para>
     </listitem>
 
     <listitem>
-      <para><ulink url="mailto:jeremy@linuxfromscratch.org">Jeremy
-      Utley</ulink> &lt;jeremy@linuxfromscratch.org&gt; &ndash; LFS Technical
-      Writer, Bugzilla Maintainer, LFS-Bootscripts Maintainer</para>
+      <para>Jeremy Utley &ndash; LFS Technical Writer, Bugzilla Maintainer, 
+      LFS-Bootscripts Maintainer</para>
     </listitem>
 
     <listitem>
