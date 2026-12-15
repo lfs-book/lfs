@@ -108,6 +108,9 @@ export BUILD_BZIP2=0</userinput></screen>
 
 <screen><userinput remap="test">TEST_JOBS=$(nproc) make test_harness</userinput></screen>
 
+    <para>Six tests are known to fail in op/magic.t due to changes in 
+    coreutils 9.12 and later.</para>
+
     <para>Install the package and clean up:</para>
 
 <screen><userinput remap="install">make install

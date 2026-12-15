@@ -19,9 +19,9 @@
 <!ENTITY coreutils-i18n-patch-md5 "e776ce5c8e03e065dc07dc6f20ab65e9">
 <!ENTITY coreutils-i18n-patch-size "67 KB">
 
-<!ENTITY expect-gcc15-patch "expect-&expect-version;-gcc15-1.patch">
-<!ENTITY expect-gcc15-patch-md5 "0ca4d6bb8d572fbcdb13cb36cd34833e">
-<!ENTITY expect-gcc15-patch-size "12 KB">
+<!ENTITY expect-tcl9-patch "expect-&expect-version;-tcl9-1.patch">
+<!ENTITY expect-tcl9-patch-md5 "914317e1ecc255c072d61c8d11609c05">
+<!ENTITY expect-tcl9-patch-size "59 KB">
 
 <!ENTITY glibc-fhs-patch "glibc-fhs-1.patch">
 <!ENTITY glibc-fhs-patch-md5 "9a5997c3452909b1769918c759eff8a2">

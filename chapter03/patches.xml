@@ -60,10 +60,10 @@
     </varlistentry>
 
     <varlistentry>
-      <term>Expect GCC15 Patch - <token>&expect-gcc15-patch-size;</token>:</term>
+      <term>Expect tcl9 Patch - <token>&expect-tcl9-patch-size;</token>:</term>
       <listitem>
-        <para>Download: <ulink url="&patches-root;&expect-gcc15-patch;"/></para>
-        <para>MD5 sum: <literal>&expect-gcc15-patch-md5;</literal></para>
+        <para>Download: <ulink url="&patches-root;&expect-tcl9-patch;"/></para>
+        <para>MD5 sum: <literal>&expect-tcl9-patch-md5;</literal></para>
       </listitem>
    </varlistentry>
 

@@ -42,6 +42,10 @@
   <sect2 role="installation">
     <title>Installation of DejaGNU</title>
 
+    <para>First fix a file to make it compatible with tcl9.</para>
+
+<screen><userinput remap="pre">sed -i 's/-encoding binary/-encoding iso8859-1/' lib/utils.exp</userinput></screen>
+
     <para>The upstream recommends building DejaGNU in a dedicated build
     directory:</para>
 

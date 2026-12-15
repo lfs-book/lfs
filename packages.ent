@@ -107,10 +107,10 @@
 <!ENTITY coreutils-fin-du "194 MB">
 <!ENTITY coreutils-fin-sbu "1.2 SBU">
 
-<!ENTITY dbus-version "1.16.4">
-<!ENTITY dbus-size "1,099 KB">
+<!ENTITY dbus-version "1.16.6">
+<!ENTITY dbus-size "1,100 KB">
 <!ENTITY dbus-url "https://dbus.freedesktop.org/releases/dbus/dbus-&dbus-version;.tar.xz">
-<!ENTITY dbus-md5 "b7ed0057777e1aa1bca3348e1aaeedb2">
+<!ENTITY dbus-md5 "553556a7e0b083e61b98e4ae2d9ab051">
 <!ENTITY dbus-home "https://www.freedesktop.org/wiki/Software/dbus">
 <!ENTITY dbus-fin-du "17 MB">
 <!ENTITY dbus-fin-sbu "0.1 SBU">
@@ -383,10 +383,10 @@
 <!ENTITY libcap-fin-du "3.1 MB">
 <!ENTITY libcap-fin-sbu "less than 0.1 SBU">
 
-<!ENTITY libffi-version "3.8.2">
-<!ENTITY libffi-size "1,638 KB">
+<!ENTITY libffi-version "3.8.3">
+<!ENTITY libffi-size "1,732 KB">
 <!ENTITY libffi-url "https://github.com/libffi/libffi/releases/download/v&libffi-version;/libffi-&libffi-version;.tar.gz">
-<!ENTITY libffi-md5 "dc4caa3794ac519cd8b15aee40fd74b0">
+<!ENTITY libffi-md5 "eedea00daf95a05704cd910622f4992e">
 <!ENTITY libffi-home "https://sourceware.org/libffi/">
 <!ENTITY libffi-fin-du "12 MB">
 <!ENTITY libffi-fin-sbu "1.7 SBU">
@@ -418,12 +418,12 @@
 <!ENTITY linux-major-version "7">
 <!ENTITY linux-minor-version "3">
 <!ENTITY linux-majmin-version "&linux-major-version;.&linux-minor-version;">
-<!ENTITY linux-patch-version "6">
+<!ENTITY linux-patch-version "8">
 <!--<!ENTITY linux-version "&linux-major-version;.&linux-minor-version;">-->
 <!ENTITY linux-version "&linux-major-version;.&linux-minor-version;.&linux-patch-version;">
-<!ENTITY linux-size "158,802 KB">
+<!ENTITY linux-size "158,885 KB">
 <!ENTITY linux-url "&kernel;linux/kernel/v&linux-major-version;.x/linux-&linux-version;.tar.xz">
-<!ENTITY linux-md5 "1b51eab245496f23a008bb77edaa5d38">
+<!ENTITY linux-md5 "937383166d1cec3eddd31ceb559291f1">
 <!ENTITY linux-home "https://www.kernel.org/">
 <!-- measured for 6.10.1 / gcc-14.1.0 on x86_64 with -j4 : 
  minimum is allnoconfig 
@@ -543,10 +543,10 @@
 <!ENTITY ninja-fin-du "43 MB">
 <!ENTITY ninja-fin-sbu "0.2 SBU">
 
-<!ENTITY openssl-version "4.1.0">
-<!ENTITY openssl-size "54,432 KB">
+<!ENTITY openssl-version "4.1.1">
+<!ENTITY openssl-size "54,555 KB">
 <!ENTITY openssl-url "&github;/openssl/openssl/releases/download/openssl-&openssl-version;/openssl-&openssl-version;.tar.gz">
-<!ENTITY openssl-md5 "3dd690cc5ed65605cf4d125c1176439c">
+<!ENTITY openssl-md5 "3878f92f7a4b22c315e767a6243d3728">
 <!ENTITY openssl-home "https://www.openssl-library.org/">
 <!ENTITY openssl-fin-du "1.0 GB">
 <!ENTITY openssl-fin-sbu "1.9 SBU">
@@ -599,10 +599,10 @@
 <!ENTITY pkgconf-fin-du "47 MB">
 <!ENTITY pkgconf-fin-sbu "less than 0.1 SBU">
 
-<!ENTITY procps-ng-version "4.0.7">
-<!ENTITY procps-ng-size "1,552 KB">
+<!ENTITY procps-ng-version "4.0.8">
+<!ENTITY procps-ng-size "1,603 KB">
 <!ENTITY procps-ng-url "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-&procps-ng-version;.tar.xz">
-<!ENTITY procps-ng-md5 "d47bdda51c4bd595a1ab21b8e538bcb3">
+<!ENTITY procps-ng-md5 "0da51fd1b0a83fb92172264eea658bd6">
 <!ENTITY procps-ng-home "https://gitlab.com/procps-ng/procps/">
 <!ENTITY procps-ng-fin-du "28 MB">
 <!ENTITY procps-ng-fin-sbu "0.1 SBU">
@@ -618,19 +618,19 @@
 <!-- If python minor version changes, updates in python and
      meson pages will be needed: python3.6 and python3.6m -->
 
-<!ENTITY python-version "3.15.2">
+<!ENTITY python-version "3.15.3">
 <!ENTITY python-minor "3.15">
-<!ENTITY python-size "27,306 KB">
+<!ENTITY python-size "25,632 KB">
 <!ENTITY python-url "https://www.python.org/ftp/python/&python-version;/Python-&python-version;.tar.xz">
-<!ENTITY python-md5 "fa9fdb83b421033bd86f43662d311f69">
+<!ENTITY python-md5 "c1d07a3c80e6ed11628b959d020b368d">
 <!ENTITY python-home "https://www.python.org/">
 <!ENTITY python-tmp-du "603 MB">
 <!ENTITY python-tmp-sbu "0.5 SBU">
 <!ENTITY python-fin-du "509 MB">
 <!ENTITY python-fin-sbu "2.7 SBU">
 <!ENTITY python-docs-url "https://www.python.org/ftp/python/doc/&python-version;/python-&python-version;-docs-html.tar.bz2">
-<!ENTITY python-docs-md5 "0e00ffa02d844bc89ea83c00af42ec91">
-<!ENTITY python-docs-size "11,251 KB">
+<!ENTITY python-docs-md5 "8f653cc149ee5a583734adaa9cef6a9c">
+<!ENTITY python-docs-size "9,515 KB">
 
 <!ENTITY readline-version "8.3">
 <!ENTITY readline-soversion "8.3"><!-- used for stripping -->
@@ -667,20 +667,20 @@
 <!ENTITY shadow-fin-du "112 MB">
 <!ENTITY shadow-fin-sbu "0.1 SBU">
 
-<!ENTITY sqlite-version "3540100">
-<!ENTITY sqlite-short-version "3.54.1">
+<!ENTITY sqlite-version "3550000">
+<!ENTITY sqlite-short-version "3.55.0">
 <!ENTITY sqlite-year "2026">
-<!ENTITY sqlite-size "3,255 KB">
+<!ENTITY sqlite-size "3,339 KB">
 <!ENTITY sqlite-url "https://sqlite.org/&sqlite-year;/sqlite-autoconf-&sqlite-version;.tar.gz">
-<!ENTITY sqlite-md5 "5578c8ff43f5eb1ec671f0a2766b53c9">
+<!ENTITY sqlite-md5 "b62314e754f1b1b17ed80e978c380dbe">
 <!ENTITY sqlite-home "https://sqlite.org">
 <!ENTITY sqlite-fin-du "128 MB">
 <!ENTITY sqlite-fin-sbu "0.4 SBU">
 <!ENTITY sqlite-doc-version "&sqlite-version;">
-<!ENTITY sqlite-doc-size "11,682 KB">
+<!ENTITY sqlite-doc-size "11,730 KB">
 <!--<!ENTITY sqlite-doc-url  "&anduin-sources;/sqlite-doc-&sqlite-doc-version;.tar.xz">-->
 <!ENTITY sqlite-doc-url  "https://sqlite.org/&sqlite-year;/sqlite-doc-&sqlite-doc-version;.zip">
-<!ENTITY sqlite-doc-md5  "f6dfc9d04e7c837ab03a5bb28b3cce9b">
+<!ENTITY sqlite-doc-md5  "7bb126f261405a681f9da17fe51351a9">
 
 <!ENTITY sysklogd-version "2.8.0">
 <!ENTITY sysklogd-size "480 KB">
@@ -724,17 +724,17 @@
 <!ENTITY tar-fin-du "43 MB">
 <!ENTITY tar-fin-sbu "0.5 SBU">
 
-<!ENTITY tcl-version "8.6.18">
-<!ENTITY tcl-major-version "8.6">
-<!ENTITY tcl-size "11,540 KB">
+<!ENTITY tcl-version "9.0.4">
+<!ENTITY tcl-major-version "9.0">
+<!ENTITY tcl-size "11,589 KB">
 <!ENTITY tcl-url "https://downloads.sourceforge.net/tcl/tcl&tcl-version;-src.tar.gz">
-<!ENTITY tcl-md5 "acfe0c9f7d0c626ecf026e834a888da6">
+<!ENTITY tcl-md5 "6c409d091c8f85f8601957bb6e77c8b3">
 <!ENTITY tcl-home "https://tcl.sourceforge.net/">
 <!ENTITY tcl-docs-url "https://downloads.sourceforge.net/tcl/tcl&tcl-version;-html.tar.gz">
-<!ENTITY tcl-docs-md5 "54d1ff0f5eee4e81e5cdaa4baa343397">
-<!ENTITY tcl-docs-size "1,172 KB">
-<!ENTITY tcl-tmp-du "92 MB">
-<!ENTITY tcl-tmp-sbu "2.9 SBU">
+<!ENTITY tcl-docs-md5 "a085f861ac66f36d6801f9bc61102915">
+<!ENTITY tcl-docs-size "1,296 KB">
+<!ENTITY tcl-tmp-du "106 MB">
+<!ENTITY tcl-tmp-sbu "3.5 SBU">
 
 <!ENTITY texinfo-version "7.3">
 <!ENTITY texinfo-size "6,778 KB">
@@ -807,10 +807,10 @@
 <!ENTITY xml-parser-fin-du "2.3 MB">
 <!ENTITY xml-parser-fin-sbu "less than 0.1 SBU">
 
-<!ENTITY xz-version "5.8.4">
-<!ENTITY xz-size "1,531 KB">
+<!ENTITY xz-version "5.8.5">
+<!ENTITY xz-size "1,639 KB">
 <!ENTITY xz-url "https://github.com//tukaani-project/xz/releases/download/v&xz-version;/xz-&xz-version;.tar.xz">
-<!ENTITY xz-md5 "8b2f092ad33e560bc04ffdbe3101daa7">
+<!ENTITY xz-md5 "6c5cfc5f2d9207997ba6cab375744501">
 <!ENTITY xz-home "https://tukaani.org/xz">
 <!ENTITY xz-tmp-du "24 MB">
 <!ENTITY xz-tmp-sbu "0.1 SBU">

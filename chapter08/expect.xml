@@ -67,9 +67,9 @@
     GDBM, and of course Expect itself) will fail catastrophically, and other
     subtle breakages may also happen.</para>
 
-    <para>Now, make some changes to allow the package with gcc-15.1 or later:</para>
+    <para>Now, make some changes to allow the package with tcl9.0.4 or later:</para>
 
-<screen><userinput remap="pre">patch -Np1 -i ../&expect-gcc15-patch;</userinput></screen>
+<screen><userinput remap="pre">patch -Np1 -i ../&expect-tcl9-patch;</userinput></screen>
 
     <para>Prepare Expect for compilation:</para>
 

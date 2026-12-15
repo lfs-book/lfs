@@ -98,8 +98,8 @@
     <!-- DO NOT REMOVE EVEN IF IT'S NOT REPRODUCIBLE IN JHALFS:
          jhalfs creates /etc/resolv.conf, that's different from the
          by-hand build.  -->
-    <para>Two tests, <literal>test_os2</literal> and
-    <literal>test_httplib</literal>, are known to fail.</para> 
+    <para>Two tests, <literal>test_getlogin</literal> and
+    <literal>test_httplib</literal>, are known to fail in the LFS chroot environment.</para> 
 
     <para>Install the package:</para>
 

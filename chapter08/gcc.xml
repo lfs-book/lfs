@@ -202,6 +202,9 @@ su tester -c "PATH=$PATH make -k check"</userinput></screen>
     <filename>pr111657-1.c</filename>,
     <filename>pr115102.c</filename>,
     <filename>pr116896.c</filename>,
+    <filename>pr125355*.c</filename>,
+    <filename>memset-pr70308-1{a,b}.c</filename>,
+    <filename>xchg-4.c</filename>,
     <filename>pr120881-2a.c</filename>, and
     <filename>pr122343-4a.c</filename> are known to fail.
     The test named <filename>shift-gf2p8affine-2.c</filename> is known

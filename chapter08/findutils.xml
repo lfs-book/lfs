@@ -83,7 +83,8 @@ esac</userinput></screen>
     <para>To test the results, issue:</para>
 
 <screen><userinput remap="test">chown -R tester .
-su tester -c "PATH=$PATH make check -k"</userinput></screen>
+su tester -c "PATH=$PATH LANG=C.UTF-8 make check -k"</userinput></screen>
+    <!-- tcl9 causes two tests to fail without a LANG setting.  -->
 
     <!-- See the bottom https://sourceware.org/glibc/wiki/Release/2.44 -->
     <para>
