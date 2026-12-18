@@ -40,7 +40,6 @@
       [ ] <emphasis role='blue'>E</emphasis>nable the firmware sysfs fallback mechanism   [FW_LOADER_USER_HELPER]
   <emphasis role='blue'>F</emphasis>irmware Drivers ---&gt;
     [*] <emphasis role='blue'>E</emphasis>xport DMI identification via sysfs to userspace                 [DMIID]
-    [*] M<emphasis role='blue'>a</emphasis>rk VGA/VBE/EFI FB as generic system framebuffer       [SYSFB_SIMPLEFB]
   <emphasis role='blue'>C</emphasis>haracter devices ---&gt;
     -*- <emphasis role='blue'>E</emphasis>nable TTY                                                         [TTY]
     [ ]   <emphasis role='blue'>A</emphasis>llow legacy TIOCSTI usage                            [LEGACY_TIOCSTI]
@@ -54,7 +53,8 @@
       [*] <emphasis role='blue'>E</emphasis>nable legacy fbdev support for your modesetting driver
                                                       ...  [DRM_FBDEV_EMULATION]
     <emphasis role='blue'>D</emphasis>rivers for system framebuffers ---&gt;
-      &lt;*&gt; <emphasis role='blue'>S</emphasis>imple framebuffer driver                              [DRM_SIMPLEDRM]
+      &lt;*&gt; <emphasis role='blue'>E</emphasis>FI framebuffer driver                                    [DRM_EFIDRM]
+      &lt;*&gt; <emphasis role='blue'>V</emphasis>ESA framebuffer driver                                  [DRM_VESADRM]
     <emphasis role='blue'>C</emphasis>onsole display driver support ---&gt;
       [*] <emphasis role='blue'>F</emphasis>ramebuffer Console support                      [FRAMEBUFFER_CONSOLE]
 

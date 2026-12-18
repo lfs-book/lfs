@@ -329,9 +329,9 @@
       <varlistentry>
         <term>
           <parameter>
-            Mark VGA/VBE/EFI FB as generic system framebuffer
-          </parameter> and
-          <parameter>Simple framebuffer driver</parameter>
+            EFI framebuffer driver
+            </parameter> and/or
+          <parameter>VESA framebuffer driver</parameter>
         </term>
         <listitem>
           <para>These allow to use the VESA framebuffer (or the EFI
@@ -339,7 +339,9 @@
           The VESA framebuffer will be set up by GRUB (or the EFI
           framebuffer will be set up by the UEFI firmware), so the DRM panic
           handler can function before the GPU-specific DRM driver is
-          loaded.</para>
+          loaded. You can enable only one of those options if you know
+          which boot system will be used, but enabling both does not
+          hurt.</para>
         </listitem>
       </varlistentry>
 
