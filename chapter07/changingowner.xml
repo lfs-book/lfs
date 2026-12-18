@@ -14,7 +14,7 @@
     <para>The commands in the remainder of this book must be performed while
     logged in as user <systemitem class="username">root</systemitem> and no
     longer as user <systemitem class="username">lfs</systemitem>. Also, double
-    check that <envar>$LFS</envar> is set in <systemitem
+    check that the <envar>LFS</envar> variable is set in <systemitem
     class="username">root</systemitem>'s environment.</para>
   </note>
 

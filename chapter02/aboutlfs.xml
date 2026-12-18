@@ -8,7 +8,7 @@
 <sect1 id="ch-partitioning-aboutlfs">
   <?dbhtml filename="aboutlfs.html"?>
 
-  <title>Setting the $LFS Variable and the Umask</title>
+  <title>Setting the <envar>LFS</envar> Variable and the Umask</title>
 
   <para>Throughout this book, the environment variable <envar>LFS</envar> will
   be used several times. You should ensure that this variable is always defined
@@ -44,8 +44,8 @@
   building or using the LFS system.</para>
 
   <caution>
-  <para>Do not forget to check that <envar>LFS</envar> is set and the
-  umask is set to <literal>022</literal> whenever
+  <para>Do not forget to check that the <envar>LFS</envar> variable is set and
+  the umask is set to <literal>022</literal> whenever
   you leave and reenter the current working environment (such as when doing a
   <command>su</command> to <systemitem class="username">root</systemitem> or
   another user). Check that the <envar>LFS</envar> variable is set up
@@ -66,7 +66,7 @@
   on the host distro).</para>
 
   <para>If any output of these two commands is incorrect, use the command
-  given earlier on this page to set <envar>$LFS</envar> to the correct
+  given earlier on this page to set <envar>LFS</envar> to the correct
   directory name and set umask to <literal>022</literal>.</para></caution>
 
   <note><para>One way to ensure that the <envar>LFS</envar> variable and the

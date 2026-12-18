@@ -8,7 +8,7 @@
 <sect1 id="ch-preps-addinguser">
   <?dbhtml filename="addinguser.html"?>
 
-  <title>Adding the LFS User</title>
+  <title>Adding the <systemitem class='username'>lfs</systemitem> User</title>
 
   <para>When logged in as user <systemitem class="username">root</systemitem>,
   making a single mistake can damage or destroy a system. Therefore,

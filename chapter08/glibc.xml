@@ -319,7 +319,7 @@ esac</userinput></screen>
             <command>cat /usr/include/linux/version.h</command>)
             or if you want to upgrade it anyway, following
             <xref linkend='ch-tools-linux-headers'/> (but removing
-            <envar>$LFS</envar> from the <command>cp</command> command).
+            <command>$LFS</command> from the <command>cp</command> command).
           </para>
         </listitem>
 
