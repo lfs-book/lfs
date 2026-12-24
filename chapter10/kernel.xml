@@ -507,6 +507,31 @@
 
   </sect2>
 
+  <sect2 id="conf-inotify" role="configuration">
+    <title>Configuring Linux Inotify Limits</title>
+
+    <indexterm zone="conf-inotify">
+      <primary sortas="e-/etc/sysctl.d/inotify.conf">/etc/sysctl.d/inotify.conf</primary>
+    </indexterm>
+
+    <para>
+      Many applications invoke the
+      <ulink role='man' url='&man;/inotify.7'>inotify(7)</ulink> API to
+      monitor filesystem events.  The default limits of the inotify
+      resources are too tight for some of those applications, increase them
+      now:
+    </para>
+
+<screen><userinput>cat &gt; /etc/sysctl.d/inotify.conf &lt;&lt; EOF
+<literal># Begin /etc/sysctl.d/inotify.conf
+fs.inotify.max_queued_events = 32768
+fs.inotify.max_user_instances = 512
+fs.inotify.max_user_watches = 524288
+# End /etc/sysctl.d/inotify.conf</literal>
+EOF</userinput></screen>
+
+  </sect2>
+
   <sect2 id="contents-kernel" role="content">
     <title>Contents of Linux</title>
 
