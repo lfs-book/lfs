@@ -74,12 +74,7 @@
     <envar>INSTALL_LIBS</envar> prevents the installation of static
     libraries):</para>
 
-<screen><userinput remap="install">make INSTALL_LIBS= MANSUFFIX=ssl install</userinput></screen>
-
-    <para>Add the version to the documentation directory name, to be
-    consistent with other packages:</para>
-
-<screen><userinput remap="install">mv -v /usr/share/doc/openssl /usr/share/doc/openssl-&openssl-version;</userinput></screen>
+<screen><userinput remap="install">make INSTALL_LIBS= MANSUFFIX=ssl DOCDIR=/usr/share/doc/openssl-&openssl-version; install</userinput></screen>
 
     <para>If desired, install some additional documentation:</para>
 
